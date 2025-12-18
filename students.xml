@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<students>
+  <student>
+    <holderName>Ion Popescu</holderName>
+    <iban>123151346</iban>
+    <amount>25</amount>
+    <openingDate>2024-11-10</openingDate>
+  </student>
+
+  <student>
+    <holderName>Gica Marinescu</holderName>
+    <iban>23425235</iban>
+    <amount>25</amount>
+    <openingDate>2024-11-10</openingDate>
+  </student>
+
+  <student>
+    <holderName>Marcel Smecherescu</holderName>
+    <iban>123151346</iban>
+    <amount>25</amount>
+    <openingDate>2024-11-10</openingDate>
+  </student>
+
+  <student>
+    <holderName>Vali</holderName>
+    <iban>123151346</iban>
+    <amount>25</amount>
+    <openingDate>2024-11-10</openingDate>
+  </student>
+</students>
